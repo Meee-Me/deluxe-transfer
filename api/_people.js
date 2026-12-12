@@ -1,6 +1,6 @@
 // Deluxe accounts and Deluxe Transfer inboxes, through Deluxe Main.
 
-const MAIN = String(process.env.MAIN_URL || "https://deluxe-drive.deluxelordd.workers.dev/main").replace(/\/+$/, "");
+const MAIN = String(process.env.MAIN_URL || "https://drive.deluxemain.com/main").replace(/\/+$/, "");
 export const DOMAIN = String(process.env.MAIL_DOMAIN || "deluxemail.com").toLowerCase().replace(/^@/, "");
 
 // Swappable in tests.
